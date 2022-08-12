@@ -1,5 +1,3 @@
-# Payloads
-
 ## Windows 7
 
 [None]
