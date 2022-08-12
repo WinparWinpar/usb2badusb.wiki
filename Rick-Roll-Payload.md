@@ -8,9 +8,9 @@ Dim x
 Set oPlayer = WScript.CreateObject("WMPlayer.OCX")
 Set x = WScript.CreateObject("WScript.Shell")
 
-x.Run(x.Path + "\volup.vbs", "hidden")
+x.Run ".\volup.vbs"
 
-While true
+While True
 oPlayer.URL = "https://tinyurl.com/s63ve48"
 oPlayer.controls.play()
 While oPlayer.playState <> 1 ' 1 = Stopped
