@@ -1,5 +1,3 @@
-# Rick Roll Payload
-
 ## payload.vbs
 
 ```
