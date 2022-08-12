@@ -3,21 +3,21 @@
 ```
 Option Explicit
 
-dim oPlayer
-dim x
-set x = WScript.CreateObject("wscript.shell")
-set oPlayer = WScript.CreateObject("WMPlayer.OCX")
+Dim oPlayer
+Dim x
+Set oPlayer = WScript.CreateObject("WMPlayer.OCX")
+Set x = WScript.CreateObject("WScript.Shell")
 
 x.Run(x.Path + "\volup.vbs", "hidden")
 
-while true
-oPlayer.URL = "http://tinyurl.com/s63ve48"
-oPlayer.controls.play
-while oPlayer.playState <> 1 ' 1 = Stopped
-WScript.Sleep 100
-wend
+While true
+oPlayer.URL = "https://tinyurl.com/s63ve48"
+oPlayer.controls.play()
+While oPlayer.playState <> 1 ' 1 = Stopped
+WScript.Sleep(100)
+Wend
 oPlayer.close
-wend
+Wend
 ```
 
 ## volup.vbs
@@ -25,10 +25,10 @@ wend
 ```
 Option Explicit
 
-dim x
-set x = CreateObject("WScript.Shell")
+Dim x
+Set x = WScript.CreateObject("WScript.Shell")
 
-do
+Do
 x.SendKeys(chr(&hAF))
-loop
+Loop
 ```
